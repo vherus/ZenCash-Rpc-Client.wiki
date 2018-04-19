@@ -1,7 +1,7 @@
 ***
 
 ```php
-ZenCash\Rpc\Command\Control\GetInfo
+ZenCash\Rpc\Command\Control\GetInfo;
 ```
 
 ***
