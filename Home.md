@@ -1,1 +1,1 @@
-Welcome to the ZenCash-Rpc-Client wiki!
+Work in progress.
