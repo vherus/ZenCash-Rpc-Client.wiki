@@ -1,1 +1,4 @@
 # Commands
+
+## Control
+* GetInfo
