@@ -1,4 +1,4 @@
 # Commands
 
-**Control**
-* GetInfo
+**ZenCash\Rpc\Command\Control**
+* [GetInfo](https://github.com/vherus/ZenCash-Rpc-Client/wiki/GetInfo)
