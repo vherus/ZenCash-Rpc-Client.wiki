@@ -1,9 +1,7 @@
 ***
-
-```php
-ZenCash\Rpc\Command\Control\GetInfo;
+```ruby
+ZenCash\Rpc\Command\Control\GetInfo();
 ```
-
 ***
 
 Returns an object containing various state info.
