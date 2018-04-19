@@ -9,7 +9,7 @@ ZenCash\Rpc\Command\Control\GetInfo;
 Returns an object containing various state info.
 
 ```javascript
-// PSR-7 Response Body Contents
+// PSR-7 Response Body Contents Example
 {
   "version": xxxxx,           // (numeric) the server version
   "protocolversion": xxxxx,   // (numeric) the protocol version
