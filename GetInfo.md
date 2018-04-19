@@ -1,6 +1,6 @@
 ***
 ```ruby
-ZenCash\Rpc\Command\Control\GetInfo();
+ZenCash\Rpc\Command\Control\GetInfo()
 ```
 ***
 
