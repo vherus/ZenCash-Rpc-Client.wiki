@@ -1,6 +1,8 @@
-# Commands
+```php
+ZenCash\Rpc\Command...
+```
 
 ```php
-...\Command\Control
+...\Control
 ```
 * [GetInfo](https://github.com/vherus/ZenCash-Rpc-Client/wiki/GetInfo)
