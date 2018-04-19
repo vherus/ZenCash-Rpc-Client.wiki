@@ -1,8 +1,7 @@
 ***
+`ZenCash\Rpc\Command\Control\Help(string|null $command)`
 
-```php
-ZenCash\Rpc\Command\Control\Help(?string $command);
-```
+
 
 ***
 
