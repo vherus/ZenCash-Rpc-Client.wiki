@@ -1,8 +1,7 @@
 ***
-`ZenCash\Rpc\Command\Control\Help(string|null $command)`
-
-
-
+```ruby
+ZenCash\Rpc\Command\Control\Help(string|null $command)
+```
 ***
 
 List all commands, or get help for a specified command.
